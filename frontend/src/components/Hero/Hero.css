@@ -1,0 +1,25 @@
+.hero-section {
+  isolation: isolate;
+}
+
+.hero-name-gradient {
+  background: linear-gradient(90deg, #22d3ee 0%, #ffffff 115%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-social-button:hover {
+  box-shadow: 0 0 22px rgba(34, 211, 238, 0.22);
+}
+
+.hero-primary-button:hover {
+  box-shadow: 0 14px 34px rgba(34, 211, 238, 0.22);
+}
+
+@media (max-width: 640px) {
+  .hero-section {
+    padding-top: 88px;
+    padding-bottom: 88px;
+  }
+}

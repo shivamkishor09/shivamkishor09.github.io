@@ -1,0 +1,46 @@
+.about-section {
+  scroll-margin-top: 96px;
+}
+
+.about-skill-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.about-skill-card::before {
+  position: absolute;
+  top: 0;
+  left: 1.25rem;
+  right: 1.25rem;
+  height: 2px;
+  content: "";
+  opacity: 0.9;
+}
+
+.about-card-cyan::before {
+  background: #22d3ee;
+}
+
+.about-card-blue::before {
+  background: #60a5fa;
+}
+
+.about-card-purple::before {
+  background: #a78bfa;
+}
+
+.about-skill-card:hover {
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.32);
+}
+
+.about-profile-card {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (max-width: 640px) {
+  .about-section {
+    padding-top: 48px;
+    padding-bottom: 88px;
+  }
+}
